@@ -70,7 +70,7 @@ jobs:
 
       - name: Comment PR validation feedback
         if: steps.validate.outcome == 'failure'
-        uses: actions/github-script@v8
+        uses: actions/github-script@v9
         env:
           VALIDATION_FEEDBACK: ${{ steps.validate.outputs.feedback }}
         with:
